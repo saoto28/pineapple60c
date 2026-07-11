@@ -110,3 +110,8 @@ All Pineapple projects repository:
 https://github.com/saoto28/pineapple60
 
 Twitter: https://x.com/saoto28
+
+### License
+This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org).
+Copyright (c) 2026 Saoto Tsuchiya (saoto28)
+
