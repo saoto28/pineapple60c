@@ -111,6 +111,22 @@ https://github.com/saoto28/pineapple60
 
 Twitter: https://x.com/saoto28
 
+
 ### License
-This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org).  
+
+Different licenses may apply to the various components of this project.
+
+#### 1. Keyboard Case
+The mechanical structure and designs of the casing work in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/deed).  
 Copyright (c) 2026 Saoto Tsuchiya (saoto28)
+
+* Personal / Non-Commercial Use: You are free to share, copy, and modify this project for personal, non-commercial purposes.
+* Commercial Use: Any commercial exploitation—including manufacturing, selling, or distributing products based on this design or mathematical logic—strictly requires a separate commercial license agreement.
+
+For commercial licensing inquiries, please contact: saoto.tsuchiya@gmail.com
+
+#### 2. PCB
+TBD (To Be Determined)
+
+#### 3. Firmware
+TBD (To Be Determined)
