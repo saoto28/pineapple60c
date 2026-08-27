@@ -117,7 +117,7 @@ Twitter: https://x.com/saoto28
 Different licenses may apply to the various components of this project.
 
 #### 1. Keyboard Case
-The mechanical structure and designs of the casing work in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/deed).  
+The mechanical structure and designs of the casing work in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/deed). (CC BY-NC 4.0)  
 Copyright (c) 2026 Saoto Tsuchiya (saoto28)
 
 * Personal / Non-Commercial Use: You are free to share, copy, and modify this project for personal, non-commercial purposes.
@@ -129,4 +129,4 @@ For commercial licensing inquiries, please contact: saoto.tsuchiya@gmail.com
 TBD (To Be Determined)
 
 #### 3. Firmware
-TBD (To Be Determined)
+As it is based on [QMK Firmware](https://github.com/qmk/qmk_firmware), the GPL-2.0 license applies.
