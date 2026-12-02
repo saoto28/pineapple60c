@@ -48,6 +48,18 @@ Videos:
 The centrally tilted hinge is currently patented in Japan. Personal, non-commercial use is permitted, but a separate license agreement is required for sale or commercial transfer.  
 See detail in Japanese section
 
+### ver. 2.0
+2026-12 Currently developing version 2.0  
+
+|   | ver.1.0 | ver.2.0 |
+| - | ------- | ------- |
+| main<br>controller | Atmega 32U4  | RP2040 |
+| sub<br>controller |MCP23017<br>(IO Expander) |RP2040 |
+| Pointing device | SK8707-01-004 | SK8707-01-004 |
+| Keyswitch | choc V2 | choc V2 |
+| Keyswitch Mounting | Solder | Hot-swap |
+| Number of Keyswitches<br>(w/o TrackPoint switches) | 68 | 67 | 
+
 ## <a name="japanese"></a>Japanese
 別名 Pineapple60-C または p60c。 
 中央の盛り上がったエルゴノミックレイアウトと平らな状態に変形可能なキーボード。  
